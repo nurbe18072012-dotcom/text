@@ -1,13 +1,21 @@
-var text = prompt("so'z yozing:").trim()
+/*var  number = prompt("Son kiriting")
 
-var first = text.charAt(0).toLowerCase()
-var second = text.charAt(0).toUpperCase()
-var third = text.slice(1)
+for (var i = 1; i <= number; i++){
+    alert(i)
+}*/
 
-if (text.charAt(0) === first){
-    alert(second + third)
-} else if (text.charAt(0) === second){
-    alert(first + third)
-} else {
-    alert("xato")
+
+
+
+var text = prompt("Matn kiriting:");
+var letter = prompt("Qaysi harfni sanaymiz?");
+
+var count = 0;
+
+for (var i = 0; i < text.length; i++) {
+    if (text[i] === letter) {
+        count++;
+    }
 }
+
+console.log("Harf soni:", count);
