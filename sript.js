@@ -1,21 +1,13 @@
-/*var  number = prompt("Son kiriting")
+var text = prompt("So'z kiriting:");
 
-for (var i = 1; i <= number; i++){
-    alert(i)
-}*/
+if (text.includes(",")) {
 
+    var words = text.split(",");
 
-
-
-var text = prompt("Matn kiriting:");
-var letter = prompt("Qaysi harfni sanaymiz?");
-
-var count = 0;
-
-for (var i = 0; i < text.length; i++) {
-    if (text[i] === letter) {
-        count++;
+    for (var i = 0; i < words.length; i++) {
+        console.log(words[i].trim());
     }
-}
 
-console.log("Harf soni:", count);
+    console.log("Jami so'zlar soni: " + words.length);
+
+}
