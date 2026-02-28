@@ -1,13 +1,8 @@
-var text = prompt("So'z kiriting:");
+var text = prompt("Matn yozing:");
+var teskari = "";
 
-if (text.includes(",")) {
-
-    var words = text.split(",");
-
-    for (var i = 0; i < words.length; i++) {
-        console.log(words[i].trim());
-    }
-
-    console.log("Jami so'zlar soni: " + words.length);
-
+for (var i = text.length - 1; i >= 0; i--) {
+    teskari += text[i];
 }
+
+alert(teskari);
